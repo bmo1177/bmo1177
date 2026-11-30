@@ -1,110 +1,72 @@
 <div align="center">
-  <h1>👋 Hi, I'm Mohamed Oussama Belalia</h1>
-  <p><strong>MSc Software Engineering (GL) · AI Researcher · Medical AI Engineer</strong></p>
-  <p><em>Building neurosymbolic and multimodal AI systems at the intersection of clinical reasoning and edge deployment.</em></p>
+  <h1>Mohamed Oussama Belalia</h1>
+  <p><strong>Medical AI · Edge Inference · Agentic Systems</strong></p>
+  <p>MSc Software Engineering, Université Ibn Khaldoun Tiaret — 18/20, 3rd in class</p>
   <p>
-    <a href="https://github.com/bmo1177/NeuroDetectLite"><img src="https://img.shields.io/badge/Thesis-18%2F20-brightgreen?style=for-the-badge" alt="Thesis 18/20"/></a>
-    <a href="https://neuro-detect-lite.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-success?style=for-the-badge" alt="Live demo"/></a>
-    <a href="https://github.com/bmo1177/NeuroDetectLite/blob/main/writing-article/main.pdf"><img src="https://img.shields.io/badge/Paper-PDF-red?style=for-the-badge" alt="Thesis PDF"/></a>
+    <a href="https://www.linkedin.com/in/mohamed-oussama-belalia-946481229/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>&nbsp;
+    <a href="mailto:mohamedoussama.belalia@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" /></a>&nbsp;
+    <a href="https://neuro-detect-lite.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0F172A?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Live Demo" /></a>&nbsp;
+    <a href="https://huggingface.co/subarufly17/neurodetectlite-models"><img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=flat-square&logo=huggingface&logoColor=38BDF8" alt="Hugging Face" /></a>
   </p>
+  <!-- TODO: add verified Upwork profile URL -->
+  <!-- TODO: add verified CV or portfolio URL -->
 </div>
 
 ---
 
-## 🧠 About Me
+## Profile
 
-I hold a Master's degree in Software Engineering from **Université Ibn Khaldoun, Tiaret**, supervised by **Prof. Tahar Zioual**. My thesis - **NeuroDetect Lite** - is a lightweight neurosymbolic clinical decision support system for early Alzheimer's detection, co-authored with Kheireddine Belghitar. It was defended in 2026 with a mark of **18/20**.
-
-Before CS, I spent two years in medical school - which shapes how I think about clinical AI: precision matters, and explainability isn't optional.
-
-I also presented **ClinReasonViz** at **IEEE PAIS'26** with Prof. Abdelkader Ouared.
-
-My current focus is two-track:
-- 🔬 Extending NeuroDetect Lite into a peer-reviewed journal paper (VLM + QLoRA on OASIS-3, targeting *Computers in Biology and Medicine*)
-- 💼 Securing remote AI/ML engineering roles - open to full-time, contract, and freelance work
+Two years of medical school, then software engineering. I build clinical decision support that survives a CPU, a clinician, and a regulator. Currently extending NeuroDetect Lite into a journal manuscript — LFM2.5-VL-450M + 4-bit QLoRA on OASIS-3, targeting *Computers in Biology and Medicine*. Open to remote AI/ML Engineering, MLOps, and Agentic Systems roles (full-time, contract, freelance).
 
 ---
 
-## ⭐ Featured Work
+## Featured Work
 
-**[NeuroDetect Lite](https://github.com/bmo1177/NeuroDetectLite)** — Master's thesis, defended with **18/20** · [Live demo](https://neuro-detect-lite.vercel.app) · [Thesis PDF](https://github.com/bmo1177/NeuroDetectLite/blob/main/writing-article/main.pdf) · [Model weights](https://huggingface.co/subarufly17/neurodetectlite-models)
+**NeuroDetect Lite** — MSc Thesis<br/>
+CPU-only 3-class Alzheimer's CDSS from structural MRI. A 7-channel 2.5D pipeline and LightAlzNet (0.63 M params, 1.93 MB INT8, ~10 ms CPU) feed Grad-CAM explanations and a 7-rule DSM-5 MMSE gate that lifts accuracy from 55.68% to 73.86% (McNemar *p* = 0.003). Co-authored with Kheireddine Belghitar; supervised by Prof. Tahar Zioual. [Repo](https://github.com/bmo1177/NeuroDetectLite) · [Live Demo](https://neuro-detect-lite.vercel.app) · [Thesis PDF](https://github.com/bmo1177/NeuroDetectLite/blob/main/writing-article/main.pdf) · [Weights](https://huggingface.co/subarufly17/neurodetectlite-models)
 
-A CPU-only clinical decision support system for three-class Alzheimer's staging from structural MRI. It pairs a 7-channel 2.5D pipeline and a compact CNN ensemble with Grad-CAM explanations and a deterministic MMSE gate that lifts ensemble accuracy from 55.7% to **73.86%** (McNemar *p* = 0.003). The deployed model is **1.93 MB** with ~10 ms inference.
+**ClinReasonViz** — IEEE PAIS'26 · [Paper (DOI)](https://doi.org/10.1109/PAIS69842.2026.11605307)<br/>
+Visual reasoning platform for LLM-generated clinical cases, designed to build critical thinking in medical education. Co-author and presenter with Prof. Abdelkader Ouared.
+<!-- TODO: add verified ClinReasonViz repository or demo URL -->
 
----
+**ai-research-agent** — Autonomous LLM workflow<br/>
+Daily arXiv and tech-intelligence pipeline: scheduled Telegram digests, OpenRouter model routing, lightweight agent orchestration, hardened systemd deployment. [Repo](https://github.com/bmo1177/ai-research-agent)
 
-## 🔬 Key Research & Technical Highlights
-
-- **Neurosymbolic MMSE Gate**: 7 DSM-5 clinical rules boosted ensemble accuracy from 55.68% → 73.86% (McNemar *p* = 0.003) - the core contribution of the thesis
-- **LightAlzNet**: 0.63M params · 1.93MB INT8 · 10ms CPU inference — outperformed larger ImageNet-pretrained models on structural MRI
-- **Selective quantization**: Kept Linear layers in FP32, quantized Conv2d only — reduced INT8 F1 degradation to ~0.26%
-- **Live demo**: [neuro-detect-lite.vercel.app](https://neuro-detect-lite.vercel.app)
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/>
-</p>
-
-### ⚙️ AI / ML
-PyTorch · ONNX Runtime · TorchIO · scikit-learn · QLoRA · Hugging Face Transformers · FastAPI
-
-### 🖥️ Full-Stack & Deployment
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" width="40" height="40"/>
-</p>
-
-Tauri · Vercel · Android (Kotlin)
-
-### 🗄️ Data & Infrastructure
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40"/>
-</p>
+**HARIS** — Live full-stack<br/>
+Bilingual phishing, smishing, and vishing awareness platform with LLM-assisted analysis, branching scenarios, and simulated calls. React, Supabase, Deno, Vercel. [Live](https://haris-two-xi.vercel.app) · [Repo](https://github.com/bmo1177/HARIS)
 
 ---
 
-## 📊 GitHub Analytics
+<details>
+<summary><strong>Engineering Notes</strong></summary>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bmo1177&theme=radical&hide_border=true" height="165"/>
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=bmo1177&layout=compact&card_width=320&langs_count=6&theme=radical&hide_border=true" height="165"/>
-</p>
+- **Selective INT8** — Conv2d layers quantized; Linear and classifier layers kept FP32; ~0.26% F1 degradation versus full precision.
+- **Evaluation** — Patient-level 5-fold cross-validation; saliency maps on the final convolution block; calibration and error analysis for MCI/AD confusion.
+- **Deployment** — ONNX Runtime CPU path; FastAPI service; Docker image; deterministic preprocessing and pinned model versions.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/bmo1177/bmo1177/output/github-contribution-grid-snake-dark.svg"/>
-</p>
+</details>
 
 ---
 
-## 🚀 What I'm Working On
+## Tech Stack
 
-- 📄 **VLM paper**: LFM2.5-VL-450M + QLoRA on OASIS-3 - generative diagnostics extension of the NeuroDetect Lite baseline, targeting Elsevier *Computers in Biology and Medicine*
-- 💼 **Remote AI/ML roles**: Open to full-time and contract positions in medical AI, agentic systems, and edge deployment
-- 🛠️ **Freelance**: Available on Upwork for AI/ML engineering and full-stack projects
+| Domain | Tools |
+|---|---|
+| **AI / ML & Edge** | PyTorch · ONNX Runtime · Hugging Face Transformers · QLoRA · TorchIO · scikit-learn |
+| **Agentic & Backend** | FastAPI · Flask · LLM / RAG Agent Orchestration · PostgreSQL · SQL |
+| **Full-Stack & Desktop** | TypeScript · React · Next.js · Tauri · Leaflet · Vercel |
+| **Systems & MLOps** | Python · Linux (NixOS) · Docker · GitHub Actions · MLflow |
 
 ---
 
-## 📫 Let's Connect
+## Activity
 
-<div align="left">
-  <a href="mailto:mohamedoussama.belalia@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="32"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/mohamed-oussama-belalia-946481229/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="32"/></a>&nbsp;
-  <a href="https://discord.com/users/imaginator.way"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" height="32"/></a>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bmo1177/bmo1177/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bmo1177/bmo1177/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution grid snake animation" src="https://raw.githubusercontent.com/bmo1177/bmo1177/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
 
 ---
