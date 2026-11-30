@@ -16,7 +16,7 @@
 
 ## Profile
 
-Two years of medical school, then software engineering. I build clinical decision support that survives a CPU, a clinician, and a regulator. Currently extending NeuroDetect Lite into a journal manuscript — LFM2.5-VL-450M + 4-bit QLoRA on OASIS-3, targeting *Computers in Biology and Medicine*. Open to remote AI/ML Engineering, MLOps, and Agentic Systems roles (full-time, contract, freelance).
+Two years of medical school, then software engineering. I build clinical decision support that survives a CPU, a clinician, and a peer reviewer. Currently extending NeuroDetect Lite into a journal manuscript — LFM2.5-VL-450M + 4-bit QLoRA on OASIS-3, targeting *Computers in Biology and Medicine*. Open to remote AI/ML Engineering, MLOps, and Agentic Systems roles (full-time, contract, freelance).
 
 ---
 
