@@ -59,7 +59,7 @@ Bilingual phishing, smishing, and vishing awareness platform with LLM-assisted a
 
 ---
 
-## Activity
+## Contribution Activity
 
 <div align="center">
   <picture>
